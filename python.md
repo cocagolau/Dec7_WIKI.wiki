@@ -44,6 +44,7 @@ user$ echo 'export EZ_SETUP_OPTS="--insecure"' >> ~/.bash_profile
 ```
 
 4. virtualenv 설치
+
 - 설치
 ```
 user$ brew install pyenv-virtualenv  
