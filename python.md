@@ -1,27 +1,27 @@
-## python
+# python
 
-### python 가상환경 (for Mac)
+## python 가상환경 (for Mac)
 
-1. homebrew 설치
+### homebrew 설치
 - 터미널에서 실행 [참고](http://brew.sh/index_ko.html)
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-2. pyenv 설치
+### pyenv 설치
 - [dobest.io - 참고](https://dobest.io/how-to-set-python-dev-env/) 
 ```
 user$ brew update  
 user$ brew install pyenv  
 ```
 
-3. 환경변수 설정
+### 환경변수 설정
 - 환경변수 추가, 이후 터미널 재시작
 ```
 user$ echo 'eval "$(pyenv init -)"' >> ~/.bash_profile 
 ```
 
-4. python 3.x.x 설치
+### python 3.x.x 설치
 - 설치가능 버전 확인
    - pyenv install -list
 - 3.4.3 설치시
@@ -43,7 +43,7 @@ xcode-select --install
 user$ echo 'export EZ_SETUP_OPTS="--insecure"' >> ~/.bash_profile
 ```
 
-4. virtualenv 설치
+### virtualenv 설치
 
 - 설치
 ```
@@ -55,7 +55,7 @@ user$ brew install pyenv-virtualenv
 user$ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile 
 ```
 
-5. virtualenv 사용법
+### virtualenv 사용법
 - 가상환경 만들기
 ```
 # pyenv virtualenv [PYTHON_VERSION] [VIRTUAL_ENV_NAME]
