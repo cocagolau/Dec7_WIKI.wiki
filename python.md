@@ -5,7 +5,8 @@
 ### homebrew 설치
 - 터미널에서 실행 [참고](http://brew.sh/index_ko.html)
 ```
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+# user$는 사용자명, 터미널에 입력하지 않음.
+user$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
 ### pyenv 설치
