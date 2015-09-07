@@ -3,13 +3,48 @@
 ### python 가상환경 (for Mac)
 
 1. homebrew 설치
-
 - 터미널에서 실행 [참고](http://brew.sh/index_ko.html)
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
 2. pyenv 설치
+- [dobest.io - 참고](https://dobest.io/how-to-set-python-dev-env/) 
+```
+user$ brew update  
+user$ brew install pyenv  
+```
+
 3. 환경변수 설정
-4. pyenv virtualenv 설치
+- 환경변수 추가, 이후 터미널 재시작
+```
+user$ echo 'eval "$(pyenv init -)"' >> ~/.bash_profile 
+```
+
+4. python 3.x.x 설치
+- 설치가능 버전 확인
+   - pyenv install -list
+- 3.4.3 설치시
+```
+user$ pyenv install -v 3.4.3
+```
+- 만약 설치가 안된다면...
+   - 특히, Error: ... Missing the OpenSSL lib? [참고](https://github.com/yyuu/pyenv/issues/22)
+      - 환경설정 추가
+```
+user$ echo 'export CPPFLAGS="-I$(brew --prefix openssl)/include"' >> ~/.bash_profile 
+user$ echo 'export LDFLAGS="-L$(brew --prefix openssl)/lib"' >> ~/.bash_profile 
+```
+   - Error: ... Build faild for ssl error of curl [참고](https://github.com/yyuu/pyenv/issues/2)
+      - 해결방법
+```
+user$ echo 'export EZ_SETUP_OPTS="--insecure"' >> ~/.bash_profile
+```
+
+4. virtualenv 설치
+- 
+```
+user$ brew install pyenv-virtualenv  
+```
+
 5. 사용법
