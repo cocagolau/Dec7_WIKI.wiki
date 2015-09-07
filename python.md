@@ -24,7 +24,7 @@ user$ echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
 ### python 3.x.x 설치
 - 설치가능 버전 확인
 ```
-pyenv install -list
+user$ pyenv install -list
 ```
 
 - 3.4.3 설치시
