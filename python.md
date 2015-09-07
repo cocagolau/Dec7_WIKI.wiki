@@ -32,13 +32,14 @@ user$ pyenv install -list
 ```
 user$ pyenv install -v 3.4.3
 ```
-- 만약 설치가 안된다면...
+- 만약 설치가 안된다면...1
    - 특히, Error: ... Missing the OpenSSL lib? [참고](https://github.com/yyuu/pyenv/issues/22)
       - 환경설정 추가
 ```
 user$ echo 'export CPPFLAGS="-I$(brew --prefix openssl)/include"' >> ~/.bash_profile 
 user$ echo 'export LDFLAGS="-L$(brew --prefix openssl)/lib"' >> ~/.bash_profile 
 ```
+- 만약 설치가 안된다면...2
    - Error: ... Build faild for ssl error of curl [참고](https://github.com/yyuu/pyenv/issues/2)
       - 해결방법
 ```
