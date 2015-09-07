@@ -38,13 +38,39 @@ user$ echo 'export LDFLAGS="-L$(brew --prefix openssl)/lib"' >> ~/.bash_profile
    - Error: ... Build faild for ssl error of curl [참고](https://github.com/yyuu/pyenv/issues/2)
       - 해결방법
 ```
+xcode-select --install
+
 user$ echo 'export EZ_SETUP_OPTS="--insecure"' >> ~/.bash_profile
 ```
 
 4. virtualenv 설치
-- 
+- 설치
 ```
 user$ brew install pyenv-virtualenv  
 ```
 
-5. 사용법
+- 환경변수 추가
+```
+user$ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile 
+```
+
+5. virtualenv 사용법
+- 가상환경 만들기
+```
+# pyenv virtualenv [PYTHON_VERSION] [VIRTUAL_ENV_NAME]
+user$ pyenv virtualenv 3.4.3 venv-3.4.3
+```
+- 가상환경 활성화
+```
+user$ pyenv activate venv-3.4.3
+
+#확인
+user$ python --version
+```
+- 가상환경 비활성화
+```
+user$ pyenv deactivate venv-3.4.3
+
+#확인
+user$ python --version
+```
