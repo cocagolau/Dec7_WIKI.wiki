@@ -82,4 +82,6 @@ user$ python --version
 ```
 
 ## with pydev
-### python interpreter 설정 [참고](http://ntraft.com/eclipse-with-pydev-and-virtualenv/)
+### python interpreter 설정
+
+- [참고](http://ntraft.com/eclipse-with-pydev-and-virtualenv/)
