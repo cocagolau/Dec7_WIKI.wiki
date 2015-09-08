@@ -80,3 +80,6 @@ user$ pyenv deactivate venv-3.4.3
 #확인
 user$ python --version
 ```
+
+## with pydev
+### python interpreter 설정 [참고](http://ntraft.com/eclipse-with-pydev-and-virtualenv/)
